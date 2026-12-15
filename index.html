@@ -1,0 +1,721 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rakib Hossain - CSE Student interested in Computer Networking, Network Security and Wireless Communication.">
+    <meta name="author" content="Rakib Hossain">
+    <title>Rakib Hossain | Portfolio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#247A55',
+                        dark: '#171C19',
+                        muted: '#737B76',
+                        surface: '#F7F8F6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-white text-dark font-sans antialiased">
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+
+            <a href="#home" class="text-xl font-bold tracking-tight">
+                Rakib's Portfolio
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm text-gray-600">
+                <a href="#about" class="hover:text-accent transition">About</a>
+                <a href="#skills" class="hover:text-accent transition">Skills</a>
+                <a href="#experience" class="hover:text-accent transition">Experience</a>
+                <a href="#projects" class="hover:text-accent transition">Projects</a>
+                <a href="#contact" class="hover:text-accent transition">Contact</a>
+            </div>
+
+            <a href="#contact"
+               class="hidden md:inline-flex items-center gap-2 bg-dark text-white px-5 py-2.5 rounded-lg text-sm hover:bg-accent transition">
+                Let's Connect
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </a>
+
+            <button id="menuBtn" class="md:hidden p-2" aria-label="Open navigation menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-5 space-y-4 text-sm text-gray-600">
+            <a href="#about" class="block">About</a>
+            <a href="#skills" class="block">Skills</a>
+            <a href="#experience" class="block">Experience</a>
+            <a href="#projects" class="block">Projects</a>
+            <a href="#contact" class="block">Contact</a>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    
+<section id="home" class="mx-auto max-w-6xl px-6 py-20 md:py-28">
+
+  <div class="grid items-center gap-12 md:grid-cols-[1fr_300px]">
+
+    <!-- Left: Introduction -->
+    <div>
+
+      <div class="mb-6 flex flex-wrap gap-2">
+        <span class="inline-flex items-center gap-2 rounded-full bg-green-50 px-3 py-2 text-sm text-green-700">
+          <i data-lucide="network" class="h-4 w-4"></i>
+          CCNA Aspirant
+        </span>
+
+        <span class="inline-flex items-center gap-2 rounded-full bg-green0-50 px-3 py-2 text-sm text-green-700">
+          <i data-lucide="shield-check" class="h-4 w-4"></i>
+          Network Security Enthusiast
+        </span>
+      </div>
+
+      <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl">
+        Md. Rakib Hossain
+      </h1>
+
+      <h2 class="mt-5 text-lg font-semibold leading-relaxed text-gray-600">
+        Undergraduate Student, BSc in Computer Science & Engineering
+        <span class="mt-2 block text-green-700">
+          American International University-Bangladesh
+        </span>
+      </h2>
+
+      <p class="mt-6 text-base leading-8 text-gray-500">
+        I am interested in computer networking, network security,
+        and wireless communication. Currently, I am pursuing my
+        CCNA learning journey and developing my knowledge of
+        routing, switching, subnetting, and network troubleshooting.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact"
+                   class="inline-flex items-center gap-2 bg-accent text-white px-6 py-3 rounded-lg hover:bg-green-800 transition">
+                    Get in Touch
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+
+        <a href="https://github.com/Rakib5960" target="_blank"
+           class="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-5 py-3 text-sm hover:border-green-700">
+          <i data-lucide="github" class="h-4 w-4"></i>
+          GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/rakib-hossain-b51bb53a5/" target="_blank"
+           class="inline-flex items-center gap-2 rounded-lg border border-gray-200 px-5 py-3 text-sm hover:border-green-700">
+          <i data-lucide="linkedin" class="h-4 w-4"></i>
+          LinkedIn
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap gap-x-8 gap-y-5 border-t border-gray-100 pt-7">
+        <div>
+          <p class="text-2xl font-bold">3.31</p>
+          <p class="mt-1 text-xs text-gray-500">Current CGPA</p>
+        </div>
+
+        <div>
+          <p class="text-2xl font-bold">BSc</p>
+          <p class="mt-1 text-xs text-gray-500">Computer Science & Engineering</p>
+        </div>
+
+        <div class="max-w-[220px]">
+          <p class="text-base font-bold leading-6">
+            American International University-Bangladesh
+          </p>
+          <p class="mt-1 text-xs text-gray-500">University</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right: Profile Photo -->
+    <div class="mx-auto w-full max-w-[260px] md:max-w-[300px]">
+      <div class="rounded-2xl bg-gray-50 p-3">
+        <img
+          src="images/profile.jpg"
+          alt="Md. Rakib Hossain"
+          class="aspect-[3/4] w-full rounded-xl object-cover object-center"
+        >
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- About Section -->
+    <section id="about" class="bg-surface py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                About Me
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                A little about myself.
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-12 mt-10">
+
+                <div>
+                    <p class="text-gray-600 leading-8">
+                        I am an undergraduate Computer Science and Engineering
+                        student at American International University-Bangladesh
+                        (AIUB).
+                    </p>
+
+                    <p class="text-gray-600 leading-8 mt-5">
+                        My primary interests are computer networking,
+                        network security, and wireless communication.
+                        I am particularly interested in understanding
+                        network infrastructure, communication protocols,
+                        network administration, and security technologies.
+                    </p>
+
+                    <p class="text-gray-600 leading-8 mt-5">
+                        Alongside my academic studies, I have gained
+                        practical experience through software development
+                        and software testing during my internship.
+                    </p>
+                </div>
+
+                <div class="space-y-5">
+
+                    <div class="bg-white p-6 rounded-xl border border-gray-100">
+                        <div class="flex gap-4">
+                            <i data-lucide="network" class="w-6 h-6 text-accent"></i>
+                            <div>
+                                <h3 class="font-semibold">Computer Networking</h3>
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Network infrastructure, TCP/IP, subnetting,
+                                    VLAN, and network administration.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-gray-100">
+                        <div class="flex gap-4">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-accent"></i>
+                            <div>
+                                <h3 class="font-semibold">Network Security</h3>
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Network protection, cybersecurity concepts,
+                                    and secure communication.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-gray-100">
+                        <div class="flex gap-4">
+                            <i data-lucide="radio-tower" class="w-6 h-6 text-accent"></i>
+                            <div>
+                                <h3 class="font-semibold">Wireless Communication</h3>
+                                <p class="text-sm text-gray-500 mt-2">
+                                    Wireless technologies and modern
+                                    communication systems.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                Education
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                Academic Background
+            </h2>
+
+            <div class="mt-10 border border-gray-100 rounded-xl p-7 md:p-9">
+
+                <div class="flex flex-col md:flex-row md:justify-between md:items-start gap-5">
+
+                    <div>
+                        <h3 class="text-xl font-bold">
+                            Bachelor of Science in Computer Science & Engineering
+                        </h3>
+
+                        <p class="text-accent mt-2 font-medium">
+                            American International University-Bangladesh (AIUB)
+                        </p>
+
+                        <p class="text-gray-500 text-sm mt-3">
+                            Undergraduate Student
+                        </p>
+                    </div>
+
+                    <div class="bg-surface px-5 py-4 rounded-lg">
+                        <p class="text-2xl font-bold">3.31 / 4.00</p>
+                        <p class="text-sm text-gray-500 mt-1">Current CGPA</p>
+                    </div>
+
+                </div>
+
+                <div class="mt-7 pt-6 border-t border-gray-100">
+                    <p class="text-sm text-gray-500 mb-3">Relevant Academic Interests</p>
+
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-surface px-3 py-2 rounded-lg text-sm">Computer Networks</span>
+                        <span class="bg-surface px-3 py-2 rounded-lg text-sm">Advanced Computer Networks</span>
+                        <span class="bg-surface px-3 py-2 rounded-lg text-sm">Network Security</span>
+                        <span class="bg-surface px-3 py-2 rounded-lg text-sm">Telecommunication</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="bg-surface py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                Technical Skills
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                Technologies & Knowledge
+            </h2>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="network" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Networking</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">TCP/IP</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Subnetting</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">VLAN</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">DHCP</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Routing</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="shield-check" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Security</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Network Security</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Cryptography</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Cybersecurity</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="code-2" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Programming</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">C++</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Java</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">HTML</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="database" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Tools & Platforms</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Git</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">GitHub</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">XAMPP</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Cisco Packet Tracer</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="test-tube" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Software Testing</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Functional Testing</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Manual Testing</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Bug Reporting</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-100">
+                    <i data-lucide="users" class="w-7 h-7 text-accent mb-5"></i>
+                    <h3 class="font-semibold text-lg">Professional Skills</h3>
+                    <div class="flex flex-wrap gap-2 mt-4">
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Problem Solving</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Teamwork</span>
+                        <span class="text-sm bg-surface px-3 py-2 rounded-md">Communication</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Internship Experience -->
+    <section id="experience" class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                Experience
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                Internship Experience
+            </h2>
+
+            <div class="mt-10 border-l-2 border-accent pl-7 py-2">
+
+                <p class="text-sm text-accent font-semibold">
+                    Internship
+                </p>
+
+                <h3 class="text-xl font-bold mt-2">
+                    Software Development & Software Testing
+                </h3>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Software Company · Intern
+                </p>
+
+                <p class="text-gray-600 leading-8 mt-5 max-w-3xl">
+                    Gained practical experience in software development and
+                    software testing by working with different business
+                    management applications. Contributed to software-related
+                    tasks and tested application functionality to identify
+                    issues and improve reliability.
+                </p>
+
+                <h4 class="font-semibold mt-7 mb-4">
+                    Systems and Applications
+                </h4>
+
+                <div class="grid md:grid-cols-3 gap-4">
+
+                    <div class="bg-surface rounded-xl p-5">
+                        <i data-lucide="users" class="w-6 h-6 text-accent mb-4"></i>
+                        <h5 class="font-semibold">Customer Relationship Management</h5>
+                        <p class="text-sm text-gray-500 mt-2">
+                            CRM application functionality and workflow testing.
+                        </p>
+                    </div>
+
+                    <div class="bg-surface rounded-xl p-5">
+                        <i data-lucide="graduation-cap" class="w-6 h-6 text-accent mb-4"></i>
+                        <h5 class="font-semibold">Saparo Dental Student Management</h5>
+                        <p class="text-sm text-gray-500 mt-2">
+                            Testing student management features and application workflows.
+                        </p>
+                    </div>
+
+                    <div class="bg-surface rounded-xl p-5">
+                        <i data-lucide="calculator" class="w-6 h-6 text-accent mb-4"></i>
+                        <h5 class="font-semibold">Accounting Software</h5>
+                        <p class="text-sm text-gray-500 mt-2">
+                            Testing accounting functions, transactions,
+                            and financial reports.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="mt-7">
+                    <p class="text-sm text-gray-500 mb-3">Experience gained</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-surface px-3 py-2 rounded-md text-sm">Application Testing</span>
+                        <span class="bg-surface px-3 py-2 rounded-md text-sm">Problem Identification</span>
+                        <span class="bg-surface px-3 py-2 rounded-md text-sm">Software Development</span>
+                        <span class="bg-surface px-3 py-2 rounded-md text-sm">Business Applications</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="bg-surface py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                Projects
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                Selected Academic Projects
+            </h2>
+
+            <p class="text-gray-500 mt-4 max-w-2xl">
+                A selection of academic and technical projects developed
+                during my undergraduate studies.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6 mt-10">
+
+                <div class="bg-white border border-gray-100 rounded-xl p-7 hover:shadow-md transition">
+
+                    <div class="flex justify-between items-center">
+                        <i data-lucide="search" class="w-8 h-8 text-accent"></i>
+                        <span class="text-xs bg-surface px-3 py-2 rounded-full">Java</span>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-7">
+                        AIUB Lost & Found System
+                    </h3>
+
+                    <p class="text-gray-500 text-sm leading-7 mt-3">
+                        A Java-based application designed to simplify the
+                        university lost and found process. Users can submit
+                        lost or found item details and images, helping the
+                        Lost & Found Chamber manage and track items.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-white border border-gray-100 rounded-xl p-7 hover:shadow-md transition">
+
+                    <div class="flex justify-between items-center">
+                        <i data-lucide="building-2" class="w-8 h-8 text-accent"></i>
+                        <span class="text-xs bg-surface px-3 py-2 rounded-full">C++ / OpenGL</span>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-7">
+                        3D City Environment
+                    </h3>
+
+                    <p class="text-gray-500 text-sm leading-7 mt-3">
+                        An academic graphics project focused on creating
+                        a city environment with buildings, roads, and
+                        environmental elements using C++ and OpenGL.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-white border border-gray-100 rounded-xl p-7 hover:shadow-md transition">
+
+                    <div class="flex justify-between items-center">
+                        <i data-lucide="trees" class="w-8 h-8 text-accent"></i>
+                        <span class="text-xs bg-surface px-3 py-2 rounded-full">C++ / OpenGL</span>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-7">
+                        Bangladeshi Village Environment
+                    </h3>
+
+                    <p class="text-gray-500 text-sm leading-7 mt-3">
+                        A computer graphics project representing a
+                        Bangladeshi village environment through visual
+                        elements and 3D scene development.
+                    </p>
+
+                </div>
+
+
+                <div class="bg-white border border-gray-100 rounded-xl p-7 hover:shadow-md transition">
+
+                    <div class="flex justify-between items-center">
+                        <i data-lucide="mountain" class="w-8 h-8 text-accent"></i>
+                        <span class="text-xs bg-surface px-3 py-2 rounded-full">C++ / OpenGL</span>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-7">
+                        Waterfall & Resort Environment
+                    </h3>
+
+                    <p class="text-gray-500 text-sm leading-7 mt-3">
+                        A graphics project featuring a waterfall,
+                        resort, restaurant, and surrounding travel
+                        environment using C++ and OpenGL.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Career Interests -->
+    <section class="py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
+                What I'm Interested In
+            </p>
+
+            <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+                Areas I Want to Explore
+            </h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+
+                <div class="border border-gray-100 p-5 rounded-xl text-center">
+                    <i data-lucide="network" class="w-7 h-7 text-accent mx-auto mb-3"></i>
+                    <p class="font-medium text-sm">Network Engineering</p>
+                </div>
+
+                <div class="border border-gray-100 p-5 rounded-xl text-center">
+                    <i data-lucide="shield" class="w-7 h-7 text-accent mx-auto mb-3"></i>
+                    <p class="font-medium text-sm">Network Security</p>
+                </div>
+
+                <div class="border border-gray-100 p-5 rounded-xl text-center">
+                    <i data-lucide="radio-tower" class="w-7 h-7 text-accent mx-auto mb-3"></i>
+                    <p class="font-medium text-sm">Wireless Communication</p>
+                </div>
+
+                <div class="border border-gray-100 p-5 rounded-xl text-center">
+                    <i data-lucide="server" class="w-7 h-7 text-accent mx-auto mb-3"></i>
+                    <p class="font-medium text-sm">Network Administration</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact -->
+    <section id="contact" class="bg-dark text-white py-24">
+
+        <div class="max-w-6xl mx-auto px-6">
+
+            <p class="text-green-400 font-semibold text-sm uppercase tracking-widest mb-4">
+                Contact
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-bold tracking-tight max-w-2xl">
+                Let's connect and discuss technology.
+            </h2>
+
+            <p class="text-gray-400 leading-8 mt-6 max-w-xl">
+                I am always interested in connecting with people,
+                exploring new technologies, and learning about
+                opportunities in networking and cybersecurity.
+            </p>
+
+
+        
+
+
+        <div class="flex flex-wrap gap-6 mt-12">
+          <a href="mailto:mdrakibhossen12342@gmail.com"
+            class="flex items-center gap-2 text-gray-300 hover:text-green-400 transition">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                    mdrakibhossen12342@gmail.com
+          </a>
+
+          <a href="contact: 01315350186"
+            class="flex items-center gap-2 text-gray-300 hover:text-green-400 transition">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                    +8801315350186
+          </a>
+        </div>
+        
+        
+
+            <div class="flex flex-wrap gap-6 mt-12">
+
+                <a href="https://github.com/Rakib5960"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-2 text-gray-300 hover:text-green-400 transition">
+                    <i data-lucide="github" class="w-5 h-5"></i>
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/rakib-hossain-b51bb53a6/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-2 text-gray-300 hover:text-green-400 transition">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    LinkedIn
+                </a>
+
+            </div>
+
+            <div class="border-t border-gray-700 mt-20 pt-7 flex flex-col md:flex-row justify-between gap-4 text-sm text-gray-500">
+
+                <p>© <span id="year"></span> Rakib Hossain. All rights reserved.</p>
+
+                <a href="#home" class="hover:text-green-400 transition">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile navigation
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        // Close mobile menu after clicking a link
+        document.querySelectorAll("#mobileMenu a").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+            });
+        });
+
+        // Automatic copyright year
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
